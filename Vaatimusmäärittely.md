@@ -4,7 +4,7 @@ Dokumentin tehtävä on määritellä projektille asetetut vaatimukset. Dokument
 
 ## Dokumentin versionumero
 
-Versionumero 0.7
+Versionumero 0.8
 
 ## Materiaalin luokittelu
 
@@ -80,6 +80,12 @@ Olli Opiskelija kirjoittaa itsearvioinnin opinnäytetyöstään, sekä odottaa m
         - Koulutusvastaava
 
 ## Käyttötapaukset
+
+### Use case: Opinnäytetyön päivitys kohti viimeisintä versiota
+![Use case 1](https://github.com/Monni/TTOS0100-Ohjelmistosuunnittelu/blob/master/img/vaatimusmaarittely/usecase1.JPG)
+
+### Use case: Opinnäytetyöehdotuksen luonti ja hyväksytys
+![Use case 2](https://github.com/Monni/TTOS0100-Ohjelmistosuunnittelu/blob/master/img/vaatimusmaarittely/usecase2.JPG)
 
 ## Palvelun tärkeimmät ominaisuudet
 |Ominaisuus|
