@@ -24,3 +24,8 @@
 ![Vertaisarvioija, Ville](https://github.com/Monni/TTOS0100-Ohjelmistosuunnittelu/blob/master/img/profiles/vertaisarvioijaville.jpg)
 - 19 vuotias
 - Juuri opiskelut aloittanut, IT-taidoiltaan kokematon Ville tahtoo oppia muiden opinnäytetöistä
+
+## Tilaaja, Taavi
+![Tilaaja, Taavi](https://github.com/Monni/TTOS0100-Ohjelmistosuunnittelu/blob/master/img/profiles/tilaajataavi.jpg)
+- 35 vuotias
+- Omistaa puolet Suomesta. Amerikan kongressiedustaja. Pyörittää sivutoimisesti pientä IT-taloa Jyväskylässä
