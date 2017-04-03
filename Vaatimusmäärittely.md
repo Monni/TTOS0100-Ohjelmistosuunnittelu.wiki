@@ -4,7 +4,7 @@ Dokumentin tehtävä on määritellä projektille asetetut vaatimukset. Dokument
 
 ## Dokumentin versionumero
 
-Versionumero 0.6
+Versionumero 0.7
 
 ## Materiaalin luokittelu
 
@@ -114,7 +114,8 @@ Olli Opiskelija kirjoittaa itsearvioinnin opinnäytetyöstään, sekä odottaa m
 |ETV006|Varmuuskopiot järjestelmästä ja tietokannasta aina tuoreita ja ulkopuolisessa palvelussa|
 
 ## Riskienhallinta
-###Riskien vakavuusasteikko
+
+### Riskien vakavuusasteikko
 
 |Vakavuusaste|Kuvaus|
 |:---:|:---:|
