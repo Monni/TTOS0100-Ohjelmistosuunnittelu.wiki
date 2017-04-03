@@ -4,7 +4,7 @@ Dokumentin tehtävä on määritellä projektille asetetut vaatimukset. Dokument
 
 ## Dokumentin versionumero
 
-Versionumero 0.5
+Versionumero 0.6
 
 ## Materiaalin luokittelu
 
@@ -17,6 +17,12 @@ Dokumentti on julkinen.
 * [Toimittaja](#toimittaja)
 * [Asiakastarina](#asiakastarina)
 * [Sidosryhmät ja profiilikuvaukset](#sidosryhm%C3%A4t-ja-profiilikuvaukset)
+* [Palvelun yleiset vaatimukset ja rajoitukset](#palvelun-yleiset-vaatimukset-ja-rajoitukset-general-requirements-and-restrictions)
+* [Käyttötapaukset](#k%C3%A4ytt%C3%B6tapaukset)
+* [Palvelun tärkeimmät ominaisuudet](#palvelun-t%C3%A4rkeimm%C3%A4t-ominaisuudet)
+* [Palveluun liittyvät toiminnalliset vaatimukset](#palveluun-liittyv%C3%A4t-toiminnalliset-vaatimukset)
+* [Palveluun liittyvät ei-toiminnalliset vaatimukset](#palveluun-liittyv%C3%A4t-ei-toiminnalliset-vaatimukset)
+* [Riskienhallinta](#riskienhallinta)
 
 
 ## Johdatus
@@ -61,3 +67,65 @@ Olli Opiskelija kirjoittaa itsearvioinnin opinnäytetyöstään, sekä odottaa m
 |[Arvioija 2](https://github.com/Monni/TTOS0100-Ohjelmistosuunnittelu/wiki/Profiilikuvaukset#arvioija-aune)|
 |[Vertaisarvioija](https://github.com/Monni/TTOS0100-Ohjelmistosuunnittelu/wiki/Profiilikuvaukset#vertaisarvioija-ville)|
 |[Tilaaja](https://github.com/Monni/TTOS0100-Ohjelmistosuunnittelu/wiki/Profiilikuvaukset#tilaaja-taavi)|
+
+## Palvelun yleiset vaatimukset ja rajoitukset (General requirements and restrictions)
+
+    - Palvelun käyttö on täysin turvallista
+    - Palveluun ladatut tiedostot pysyvät palvelussa julkaisu/arvosteluvaiheeseen saakka
+    - Seuraavat henkilöt kirjautuvat palveluun ASIO/vastaavilla koulun tunnuksilla:
+        - Opiskelija
+        - Vertaisarvioija
+        - Ensimmäinen ohjaaja/arvioija
+        - Toinen ohjaaja/arvioija
+        - Koulutusvastaava
+
+## Käyttötapaukset
+
+## Palvelun tärkeimmät ominaisuudet
+|Ominaisuus|
+|:---:|
+|Yksilöity sisäänkirjautuminen|
+|Opinnäytetyön versioiden tarkastus ja palautteenanto|
+|Muistutus arvostelijalle tarkastamattomasta työstä|
+|Lopullinen opinnäytetyöarvostelu|
+
+## Palveluun liittyvät toiminnalliset vaatimukset
+
+|ID|Kuvaus|
+|:----:|:----:|
+|TV001|Yksilöity sisäänkirjautuminen ASIO-tunnuksilla|
+|TV002|Tapahtumailmoitukset sähköposti- ja/tai tekstiviestitse|
+|TV003|Muistutukset arvioijille tarkastamattomista töistä|
+|TV004|Palvelu käännetty usealle kielelle (FI/EN/SWE)|
+|TV005|Opinnäytetyön luonti, vertaisarvioijan sekä tilaajan tietojensyöttö|
+|TV006|Mahdollisuus muokata opinnäytetyön tietoja|
+|TV007|Käyttäjäkohtaiset historiatiedot opinnäytetyön/-töiden tapahtumista|
+|TV008|Palveluun lähetettyjen tiedostojen tulee olla luettavissa suoraan selaimelta, ilman tiedostojenlatausta|
+
+## Palveluun liittyvät ei-toiminnalliset vaatimukset
+
+|ID|Kuvaus|
+|:----:|:----:|
+|ETV001|Palvelun tulee toimia alustariippumattomasti|
+|ETV002|Uptime tulee olla 99.9%|
+|ETV003|Palvelun tulee toimia niin JAMKin sisäisessä verkossa, kuin ulkoverkossakin|
+|ETV004|Palvelu kykenee skaalautumaan kuorman mukaan|
+|ETV005|Suojattu yhteys palveluun|
+|ETV006|Varmuuskopiot järjestelmästä ja tietokannasta aina tuoreita ja ulkopuolisessa palvelussa|
+
+## Riskienhallinta
+###Riskien vakavuusasteikko
+
+|Vakavuusaste|Kuvaus|
+|:---:|:---:|
+|1|Lievästi vakava|
+|2|Melko vakava|
+|3|Hyvin vakava|
+
+### Riskit
+
+|ID|Kuvaus|Vakavuus|Toimenpiteet|
+|:---:|:---:|:---:|:---:|
+|RISK001|Palvelun serveri kaatuu|1|Käynnistetään serverit ja selvitetään syy tapauskohtaisesti, pyritään korjaamaan vianaiheuttaja|
+|RISK002|Tietomurto|3|Selvitetään murron laajuus ja tietoturvaongelma, tarvittaessa palautetaan jokin aiemmista järjestelmän varmuuskopioista ja korjataan aukko|
+|RISK003|Tietokanta korruptoituu|2|Palautetaan aiempi varmuuskopio uuteen tietokantaan|
