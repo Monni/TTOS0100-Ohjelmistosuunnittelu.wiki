@@ -10,8 +10,6 @@ Versionumero 0.1
 
 Dokumentti on julkinen.
 
-Lyhyt versio: Sähköinen arviointityökalu opinnäytetyölle.
-
 ### Sisältö
 * [Johdatus](#johdatus)
 * [Palvelukuvaus](#palvelukuvaus)
