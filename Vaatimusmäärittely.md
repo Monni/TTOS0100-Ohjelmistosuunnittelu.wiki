@@ -4,7 +4,7 @@ Dokumentin tehtävä on määritellä projektille asetetut vaatimukset. Dokument
 
 ## Dokumentin versionumero
 
-Versionumero 0.1
+Versionumero 0.4
 
 ## Materiaalin luokittelu
 
@@ -38,6 +38,17 @@ Miika Avela, H4211.
 Jyväskylän ammattikorkeakoulun, kolmannen vuosiasteen opiskelija.
 
 ## Asiakastarina
+Olli Opiskelija on saanut Taavi Tilaajalta toimeksiannon opinnäytetyöstä.
+Olli kirjautuu Täsmäsäähän, missä täyttää opinnäytetyöehdotuksen, minkä jätettyään ehdotuksen jättämisestä
+välittyy tieto Kalevi Koulutusvastaavalle.
+Kalevi Koulutusvastaava hyväksyy opinnäytetyöaiheen ja valitsee opinnäytetyölle kolme arvioitsijaa: Arvo Arvioijan, Aune Arvioijan, sekä Ville Vertaisarvioijan.
+
+Olli Opiskelijalla on nyt käytössään versionhallintajärjestelmä, mihin hän lähettää aina uusimman version opinnäytetyöstään väliarvioitavaksi Arvo Arvioijalle, ennen lopullista arviointia.
+Arvo Arvioija saa sähköpostin väliarviointikierroksella kulkevasta opinnäytetyöstä, minkä hän käy lukemassa ja arvostelemassa. Arvostelu synnyttää sähköpostin Olli Opiskelijalle saapuneesta väliarviosta.
+Olli Opiskelija tekee ehdotetut muutokset ja lähettää sen edelleen väliarvioitavaksi. Sama toistuu kunnes Olli Opiskelijan eikä Arvo Arvioijan mielestä korjattavaa enää löydy.
+Tällöin opinnäytetyö lähtee viimeiselle arviointikierrokselle, milloin Arvo Arvioija, Aune Arvioija, sekä Ville Vertaisarvioija saavat jokainen sähköpostin arviointia odottavasta opinnäytetyöstä.
+Olli Opiskelija kirjoittaa itsearvioinnin opinnäytetyöstään, sekä odottaa muiden arviointeja. Kun kaikki ovat valmiina, opinnäytetyön arvosana on nähtävillä Täsmäsäässä ja Olli Opiskelija saa sähköposti-ilmoituksen luettavissa olevasta arvosanasta.
+
 
 ## Sidosryhmät ja profiilikuvaukset
 |Käyttäjä|
