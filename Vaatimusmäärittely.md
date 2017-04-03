@@ -4,7 +4,7 @@ Dokumentin tehtävä on määritellä projektille asetetut vaatimukset. Dokument
 
 ## Dokumentin versionumero
 
-Versionumero 0.4
+Versionumero 0.5
 
 ## Materiaalin luokittelu
 
@@ -51,7 +51,9 @@ Olli Opiskelija kirjoittaa itsearvioinnin opinnäytetyöstään, sekä odottaa m
 
 
 ## Sidosryhmät ja profiilikuvaukset
-|Käyttäjä|
+![Stakeholders](https://github.com/Monni/TTOS0100-Ohjelmistosuunnittelu/blob/master/img/vaatimusmaarittely/stakeholders.jpg)
+
+|Sidos|
 |:---:|
 |[Opiskelija](https://github.com/Monni/TTOS0100-Ohjelmistosuunnittelu/wiki/Profiilikuvaukset#opiskelija-olli)|
 |[Koulutusvastaava](https://github.com/Monni/TTOS0100-Ohjelmistosuunnittelu/wiki/Profiilikuvaukset#koulutusvastaava-kalevi)|
