@@ -4,7 +4,7 @@ Dokumentin tehtävä on määritellä projektille asetetut vaatimukset. Dokument
 
 ## Dokumentin versionumero
 
-Versionumero 0.8
+Versionumero 0.9
 
 ## Materiaalin luokittelu
 
@@ -84,9 +84,34 @@ Olli Opiskelija kirjoittaa itsearvioinnin opinnäytetyöstään, sekä odottaa m
 ### Use case: Opinnäytetyön päivitys kohti viimeisintä versiota
 ![Use case 1](https://github.com/Monni/TTOS0100-Ohjelmistosuunnittelu/blob/master/img/vaatimusmaarittely/usecase1.JPG)
 
+#### Kuvaus
+Opiskelija lähettää Täsmäsäähän uusimman version opinnäytetyöstään.
+
+#### Vaiheet
+1. Käyttäjä avaa sovelluksen valitsemallaan selaimella
+2. Käyttäjä kirjautuu sisään ASIO-tunnuksillaan
+3. Käyttäjä lähettää uusimman version opinnäytetyöstään
+4. Käyttäjä kirjautuu ulos ja sulkee selaimen
+
+#### Poikkeukset
+- Käyttäjä syöttää tunnuksensa väärin sisäänkirjautuessaan. Palvelu ei päästä käyttäjää sisään.
+- Käyttäjä lähettää uusimman version opinnäytetyöstään virheellisessä tiedostomuodossa. Palvelu ei vastaanota tiedostoa ja huomauttaa käyttäjää muuttamaan sen oikeaan muotoon.
+
 ### Use case: Opinnäytetyöehdotuksen luonti ja hyväksytys
 ![Use case 2](https://github.com/Monni/TTOS0100-Ohjelmistosuunnittelu/blob/master/img/vaatimusmaarittely/usecase2.JPG)
 
+#### Kuvaus
+Tilaaja ehdottaa opiskelijalle opinnäytetyöaihetta. Opiskelija jättää aihe-ehdotuksen Täsmäsäähän.
+
+#### Vaiheet
+1. Tilaaja ehdottaa aihetta opiskelijalle
+2. Opiskelija kirjautuu Täsmäsäähän
+3. Opiskelija jättää opinnäytetyöaihe-ehdotuksen
+4. Koulutusvastaava hyväksyy ehdotuksen ja valitsee arvostelijat
+5. Opiskelija saa sähköposti-ilmoituksen hyväksytystä aihe-ehdotuksesta, sekä valituista arvostelijoista. Arvostelijat saavat sähköposti-ilmoituksen valinnastaan opiskelijan opinnäytetyöhön.
+
+#### Poikkeukset
+- Koulutusvastaava hylkää aihe-ehdotuksen. Opiskelija saa tästä sähköposti-ilmoituksen ja miettii yhdessä tilaajan kanssa uuden opinnäytetyöaiheen.
 ## Palvelun tärkeimmät ominaisuudet
 |Ominaisuus|
 |:---:|
