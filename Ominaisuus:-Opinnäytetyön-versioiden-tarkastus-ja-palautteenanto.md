@@ -6,6 +6,10 @@ Opiskelija on jättänyt uusimman version opinnäytetyöstään arvioitavaksi. A
 ## Tärkeimmät ominaisuuteen liittyvät käyttötapaukset
 [Use case: Opinnäytetyön päivitys kohti viimeisintä versiota](https://github.com/Monni/TTOS0100-Ohjelmistosuunnittelu/wiki/Vaatimusm%C3%A4%C3%A4rittely#use-case-opinn%C3%A4ytety%C3%B6n-p%C3%A4ivitys-kohti-viimeisint%C3%A4-versiota)
 
+# Käyttäjätarinat
+- Olli Opiskelija on kirjoittanut opinnäytetyötään muutaman viikon ja tahtoo väliarvion. Olli tahtoo saada väliarvion työstään ja lähettää sen Täsmäsäähän arvioitavaksi.
+- Arvo Arvioija tahtoo tietää miten Olli Opiskelija on edennyt harjoitustyössään ja pyytää häntä lähettämään nykyisen versionsa arvioitavaksi, jotta voi ohjata Ollia oikeaan suuntaan.
+
 ## Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
 |ID|Kuvaus|
