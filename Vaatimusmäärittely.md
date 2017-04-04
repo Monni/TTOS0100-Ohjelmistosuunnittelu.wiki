@@ -4,7 +4,7 @@ Dokumentin tehtävä on määritellä projektille asetetut vaatimukset. Dokument
 
 ## Dokumentin versionumero
 
-Versionumero 1.0
+Versionumero 1.01
 
 ## Materiaalin luokittelu
 
@@ -72,8 +72,8 @@ Olli Opiskelija kirjoittaa itsearvioinnin opinnäytetyöstään, sekä odottaa m
 ## Palvelun yleiset vaatimukset ja rajoitukset (General requirements and restrictions)
 
     - Palvelun käyttö on täysin turvallista
-    - Palveluun ladatut tiedostot pysyvät palvelussa julkaisu/arvosteluvaiheeseen saakka
-    - Seuraavat henkilöt kirjautuvat palveluun ASIO/vastaavilla koulun tunnuksilla:
+    - Palveluun lähetetyt tiedostot pysyvät tallessa versionhallinnallisesti
+    - Oikeudet tiettyyn opinnäytetyöhön vain seuraavilla henkilöillä:
         - Opiskelija
         - Vertaisarvioija
         - Ensimmäinen ohjaaja/arvioija
