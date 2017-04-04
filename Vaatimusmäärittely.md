@@ -4,7 +4,7 @@ Dokumentin tehtävä on määritellä projektille asetetut vaatimukset. Dokument
 
 ## Dokumentin versionumero
 
-Versionumero 0.9
+Versionumero 0.10
 
 ## Materiaalin luokittelu
 
@@ -115,8 +115,7 @@ Tilaaja ehdottaa opiskelijalle opinnäytetyöaihetta. Opiskelija jättää aihe-
 ## Palvelun tärkeimmät ominaisuudet
 |Ominaisuus|
 |:---:|
-|Yksilöity sisäänkirjautuminen|
-|Opinnäytetyön versioiden tarkastus ja palautteenanto|
+|[Opinnäytetyön versioiden tarkastus ja palautteenanto](https://github.com/Monni/TTOS0100-Ohjelmistosuunnittelu/wiki/Ominaisuus:-Opinn%C3%A4ytety%C3%B6n-versioiden-tarkastus-ja-palautteenanto)|
 |Muistutus arvostelijalle tarkastamattomasta työstä|
 |Lopullinen opinnäytetyöarvostelu|
 
