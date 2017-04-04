@@ -4,7 +4,7 @@ Dokumentin tehtävä on määritellä projektille asetetut vaatimukset. Dokument
 
 ## Dokumentin versionumero
 
-Versionumero 0.12
+Versionumero 0.13
 
 ## Materiaalin luokittelu
 
@@ -23,6 +23,7 @@ Dokumentti on julkinen.
 * [Palveluun liittyvät toiminnalliset vaatimukset](#palveluun-liittyv%C3%A4t-toiminnalliset-vaatimukset)
 * [Palveluun liittyvät ei-toiminnalliset vaatimukset](#palveluun-liittyv%C3%A4t-ei-toiminnalliset-vaatimukset)
 * [Riskienhallinta](#riskienhallinta)
+* [Prototyyppi](#prototyyppi)
 
 
 ## Johdatus
@@ -160,3 +161,7 @@ Tilaaja ehdottaa opiskelijalle opinnäytetyöaihetta. Opiskelija jättää aihe-
 |RISK001|Palvelun serveri kaatuu|1|Käynnistetään serverit ja selvitetään syy tapauskohtaisesti, pyritään korjaamaan vianaiheuttaja|
 |RISK002|Tietomurto|3|Selvitetään murron laajuus ja tietoturvaongelma, tarvittaessa palautetaan jokin aiemmista järjestelmän varmuuskopioista ja korjataan aukko|
 |RISK003|Tietokanta korruptoituu|2|Palautetaan aiempi varmuuskopio uuteen tietokantaan|
+
+### Prototyyppi
+Palvelun fluidui-prototyyppi
+[Prototyyppi](https://www.fluidui.com/editor/live/livePreview/cF84SXZCRnNjV2JUSFZxbkZ2UDN1OWxlZm9IQk5YcnllSA==)
