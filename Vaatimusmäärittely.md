@@ -4,7 +4,7 @@ Dokumentin tehtävä on määritellä projektille asetetut vaatimukset. Dokument
 
 ## Dokumentin versionumero
 
-Versionumero 0.13
+Versionumero 1.0
 
 ## Materiaalin luokittelu
 
